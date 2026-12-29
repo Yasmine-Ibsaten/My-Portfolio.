@@ -1,0 +1,32 @@
+
+/* Palette de couleurs */
+:root {
+    --dark: #4B0F1E;
+    --burgundy: #6D1D32;
+    --wine: #8E2B44;
+    --rose: #B23C59;
+    --pink: #CC5671;
+    --soft-pink: #E07A94;
+    --light-pink: #F7D6DC;
+    --white: #FFF8F8;
+}
+
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* Sections */
+section {
+    padding: 70px 8%;
+}
