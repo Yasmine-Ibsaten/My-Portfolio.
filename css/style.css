@@ -62,3 +62,40 @@ nav a {
 nav a:hover {
     color: #E07A94;
 }
+
+/* Section Accueil */
+#home {
+    margin: 35px auto;
+    padding: 60px 8%;
+    background-color: #F7D6DC;
+    border: 2px solid #E07A94;
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+#home h1 {
+    color: #4B0F1E;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+#home h2 {
+    color: #8E2B44;
+}
+
+#home p {
+    color: #6D1D32;
+    margin: 15px 0;
+}
+
+#home img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #CC5671;
+}
