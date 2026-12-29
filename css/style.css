@@ -30,3 +30,35 @@ body {
 section {
     padding: 70px 8%;
 }
+
+/* En-tête et navigation */
+header {
+    background-color: #4B0F1E;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #F7D6DC;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #FFF8F8;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #E07A94;
+}
