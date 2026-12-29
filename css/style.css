@@ -99,3 +99,32 @@ nav a:hover {
     border-radius: 50%;
     border: 5px solid #CC5671;
 }
+
+/* Typographie générale */
+h1 {
+    font-size: 40px;
+    color: #4B0F1E;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #8E2B44;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.4px;
+    text-align: justify;
+    color: #6D1D32;
+}
+
+/* Exception pour le nom dans la navigation */
+nav h2 {
+    text-align: left;
+    margin-bottom: 0;
+}
