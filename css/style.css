@@ -122,9 +122,25 @@ p {
     text-align: justify;
     color: #6D1D32;
 }
-
-/* Exception pour le nom dans la navigation */
 nav h2 {
     text-align: left;
     margin-bottom: 0;
+}
+/*L'élément block commence sur une nouvelle ligne */
+.example-block {
+    display: block;
+    background-color: #F7D6DC;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/*Les éléments inline restent dans le flux du texte*/
+.example-inline {
+    display: inline;
+    margin-right: 20px;
+}
+
+/*l'élément none n'est pas affiché */
+.hidden {
+    display: none;
 }
